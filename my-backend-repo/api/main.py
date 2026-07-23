@@ -63,6 +63,8 @@ def calculate_co2_savings(detour_km: float, weight_tons: float) -> float:
     return max(co2_saved, 10.0)
 
 @app.get("/")
+def read_route():
+    return {"status":"FastAPI is running successfully on vercel!"}
 def home():
     return {"status": "LoadMatch AI Engine Running"}
 
