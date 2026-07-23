@@ -1,6 +1,6 @@
 {
   "name": "the-hackathon",
-  "homepage": "https://spajaypradeep.github.io/load-match-ai/",
+  "homepage": "https://load-match-ai.vercel.app/",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
